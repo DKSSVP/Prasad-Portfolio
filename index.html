@@ -3,27 +3,22 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
-    <meta name="description"
-          content="Prasad's developer portfolio showcasing GenAI, Python, automation and software engineering projects.">
-
+    <meta name="description" content="Professional profile of Prasad — GenAI, Python and software development.">
     <meta name="author" content="Prasad">
+    <meta name="theme-color" content="#080910">
 
-    <title>Prasad | GenAI Developer Portfolio</title>
+    <title>Prasad | Professional Profile</title>
 
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-
-    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap"
-          rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
 
     <link rel="stylesheet" href="css/style.css">
 </head>
 
 <body>
 
-    <!-- Background Effects -->
-    <div class="background-effects">
+    <div class="background-effects" aria-hidden="true">
         <div class="glow glow-one"></div>
         <div class="glow glow-two"></div>
         <div class="grid-overlay"></div>
@@ -31,41 +26,43 @@
 
     <!-- Navigation -->
     <header class="header">
-        <nav class="navbar container">
+        <nav class="navbar container" aria-label="Main navigation">
 
-            <a href="#home" class="logo">
+            <a href="#home" class="logo" aria-label="Prasad home">
                 PR<span>.</span>
             </a>
+
+            <button
+                class="menu-toggle"
+                id="menuToggle"
+                aria-label="Toggle navigation"
+                aria-expanded="false"
+                aria-controls="navLinks"
+            >
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
 
             <ul class="nav-links" id="navLinks">
                 <li><a href="#home" class="nav-link active">Home</a></li>
                 <li><a href="#about" class="nav-link">About</a></li>
+                <li><a href="#experience" class="nav-link">Experience</a></li>
                 <li><a href="#skills" class="nav-link">Skills</a></li>
-                <li><a href="#projects" class="nav-link">Projects</a></li>
-                <li><a href="#journey" class="nav-link">Journey</a></li>
-                <li><a href="#contact" class="nav-link">Contact</a></li>
+                <li><a href="#education" class="nav-link">Education</a></li>
+                <li><a href="#contact" class="nav-link">Connect</a></li>
             </ul>
 
             <a href="#contact" class="nav-button">
                 Let's Connect <span>↗</span>
             </a>
 
-            <button class="menu-toggle"
-                    id="menuToggle"
-                    aria-label="Toggle navigation"
-                    aria-expanded="false">
-                <span></span>
-                <span></span>
-                <span></span>
-            </button>
-
         </nav>
     </header>
 
-
     <main>
 
-        <!-- Hero Section -->
+        <!-- Hero -->
         <section class="hero section" id="home">
 
             <div class="container hero-container">
@@ -74,240 +71,198 @@
 
                     <div class="availability">
                         <span class="status-dot"></span>
-                        Building intelligent solutions
+                        GenAI Technical Department
                     </div>
 
-                    <p class="hero-greeting">HELLO, I'M PRASAD</p>
+                    <p class="eyebrow">HELLO, I'M</p>
 
                     <h1>
-                        Building the
-                        <span class="gradient-text">Future</span>
-                        with AI &
-                        <span class="gradient-text">Technology.</span>
+                        Prasad<span class="gradient-text">.</span>
                     </h1>
 
+                    <h2 class="hero-role">
+                        GenAI &amp; Software Development
+                    </h2>
+
                     <p class="hero-description">
-                        GenAI enthusiast and developer passionate about
-                        Python, intelligent automation, AI-powered applications
-                        and solving real-world problems through technology.
+                        I work with Python, Generative AI and application development,
+                        with an interest in building practical technology solutions
+                        and continuously strengthening my engineering skills.
                     </p>
 
                     <div class="hero-buttons">
-
-                        <a href="#projects" class="primary-button">
-                            Explore My Work <span>↗</span>
+                        <a href="#experience" class="primary-button">
+                            View Experience <span>↗</span>
                         </a>
 
                         <a href="#about" class="secondary-button">
-                            Discover More
+                            About Me
                         </a>
-
                     </div>
 
                     <div class="hero-socials">
-                        <a href="https://github.com/DKSSVP"
-                           target="_blank"
-                           rel="noopener noreferrer">
-                            GitHub ↗
+                        <a
+                            href="https://www.linkedin.com/in/damodhara-k-s-s-vara-prasad-3380b7214/"
+                            target="_blank"
+                            rel="noopener noreferrer"
+                        >
+                            LinkedIn ↗
                         </a>
 
                         <span class="social-divider"></span>
 
-                        <a href="#contact">Connect with me ↗</a>
+                        <a
+                            href="https://github.com/DKSSVP"
+                            target="_blank"
+                            rel="noopener noreferrer"
+                        >
+                            GitHub ↗
+                        </a>
                     </div>
 
                 </div>
 
-
-                <!-- Hero Visual -->
+                <!-- Interactive Profile Card -->
                 <div class="hero-visual reveal">
 
-                    <div class="visual-card">
+                    <div class="profile-card">
 
-                        <div class="visual-card-header">
+                        <div class="profile-card-top">
+
                             <div class="window-dots">
                                 <span></span>
                                 <span></span>
                                 <span></span>
                             </div>
 
-                            <span class="visual-label">
-                                DEVELOPER_PROFILE
+                            <span class="profile-label">
+                                PROFESSIONAL PROFILE
                             </span>
+
                         </div>
 
-                        <div class="visual-content">
+                        <div class="profile-card-body">
 
-                            <div class="profile-symbol">
-                                <span>PR</span>
+                            <div class="profile-monogram">
+                                PR
                             </div>
 
-                            <h3>Prasad</h3>
+                            <p class="profile-overline">
+                                PROFESSIONAL FOCUS
+                            </p>
 
-                            <p>GenAI Developer</p>
+                            <h3>GenAI &amp; Technology</h3>
 
-                            <div class="visual-divider"></div>
+                            <p class="profile-copy">
+                                Building knowledge through hands-on engineering
+                                and continuous learning.
+                            </p>
 
-                            <div class="code-line">
-                                <span class="code-purple">const</span>
-                                <span class="code-blue">developer</span>
-                                =
-                                <span class="code-green">"Prasad"</span>;
-                            </div>
+                            <div class="profile-divider"></div>
 
-                            <div class="code-line">
-                                <span class="code-purple">const</span>
-                                <span class="code-blue">focus</span>
-                                =
-                                <span class="code-green">"GenAI"</span>;
-                            </div>
-
-                            <div class="code-line">
-                                <span class="code-purple">const</span>
-                                <span class="code-blue">mission</span>
-                                =
-                                <span class="code-green">"Build & Innovate"</span>;
-                            </div>
-
-                            <div class="visual-divider"></div>
-
-                            <div class="tech-tags">
+                            <div class="focus-list">
                                 <span>Python</span>
-                                <span>GenAI</span>
+                                <span>Generative AI</span>
                                 <span>APIs</span>
                                 <span>Automation</span>
                             </div>
 
                         </div>
 
-                        <div class="visual-card-footer">
-                            <span class="footer-indicator"></span>
-                            AVAILABLE FOR INNOVATION
+                        <div class="profile-card-bottom">
+                            <span class="status-dot"></span>
+                            CRAFTECHCO IT SOLUTIONS
                         </div>
 
                     </div>
 
-                    <div class="floating-badge badge-top">
+                    <div class="floating-note note-top">
                         ✦ Artificial Intelligence
                     </div>
 
-                    <div class="floating-badge badge-bottom">
-                        &lt;/&gt; Developer
+                    <div class="floating-note note-bottom">
+                        &lt;/&gt; Software Development
                     </div>
 
                 </div>
 
             </div>
 
-            <div class="hero-scroll">
+            <a class="scroll-cue" href="#about">
                 <span></span>
                 SCROLL TO EXPLORE
-            </div>
+            </a>
 
         </section>
 
-
-        <!-- Stats Section -->
-        <section class="stats-section">
-            <div class="container stats-grid">
-
-                <div class="stat-item reveal">
-                    <h2>38<span>+</span></h2>
-                    <p>GitHub Projects</p>
-                </div>
-
-                <div class="stat-item reveal">
-                    <h2>AI<span>+</span></h2>
-                    <p>Technology Focus</p>
-                </div>
-
-                <div class="stat-item reveal">
-                    <h2>2024</h2>
-                    <p>B.Tech Graduate</p>
-                </div>
-
-                <div class="stat-item reveal">
-                    <h2>∞</h2>
-                    <p>Learning Mindset</p>
-                </div>
-
-            </div>
-        </section>
-
-
-        <!-- About Section -->
+        <!-- About -->
         <section class="section about-section" id="about">
 
             <div class="container">
 
                 <div class="section-heading reveal">
-                    <span class="section-tag">01 / ABOUT ME</span>
+                    <span class="section-tag">01 / ABOUT</span>
 
                     <h2>
-                        Turning Ideas Into
-                        <span class="gradient-text">Intelligent Solutions.</span>
+                        A little about <span class="gradient-text">me.</span>
                     </h2>
 
                     <p>
-                        A little about my background, interests and approach
-                        to technology.
+                        My background, professional interests and approach to technology.
                     </p>
                 </div>
 
-                <div class="about-grid">
+                <div class="about-layout">
 
-                    <div class="about-main glass-card reveal">
+                    <article class="glass-card about-card reveal">
 
                         <h3>Who I Am</h3>
 
                         <p>
                             I'm Prasad, an Electrical and Electronics Engineering
-                            graduate with a strong interest in software
-                            development, Generative AI and intelligent systems.
+                            graduate working in the GenAI Technical Department at
+                            Craftechco IT Solutions Private Limited.
                         </p>
 
                         <p>
-                            My learning journey involves building practical
-                            applications, exploring APIs, developing Python
-                            solutions and integrating AI into real-world
-                            workflows.
+                            My technical interests include Python development,
+                            Generative AI, API integration, automation and software
+                            engineering. I enjoy learning new technologies and
+                            applying them to practical development workflows.
                         </p>
 
-                        <p>
-                            I believe in learning by building, experimenting
-                            with technology and continuously improving
-                            engineering skills.
-                        </p>
+                    </article>
 
-                    </div>
+                    <aside class="about-aside reveal">
 
-                    <div class="about-details reveal">
+                        <div class="glass-card info-card">
+                            <span class="info-icon">⌘</span>
 
-                        <div class="detail-card glass-card">
-                            <span class="detail-icon">🎓</span>
                             <div>
-                                <h4>Education</h4>
-                                <p>B.Tech – Electrical and Electronics Engineering</p>
+                                <h4>Professional Area</h4>
+                                <p>Generative AI &amp; Software Development</p>
                             </div>
                         </div>
 
-                        <div class="detail-card glass-card">
-                            <span class="detail-icon">💡</span>
+                        <div class="glass-card info-card">
+                            <span class="info-icon">↗</span>
+
                             <div>
-                                <h4>Interests</h4>
-                                <p>Generative AI, Python, Automation and Software Engineering</p>
+                                <h4>Current Organization</h4>
+                                <p>Craftechco IT Solutions Private Limited</p>
                             </div>
                         </div>
 
-                        <div class="detail-card glass-card">
-                            <span class="detail-icon">🚀</span>
+                        <div class="glass-card info-card">
+                            <span class="info-icon">◎</span>
+
                             <div>
-                                <h4>Approach</h4>
-                                <p>Practical learning and real-world implementation</p>
+                                <h4>Learning Approach</h4>
+                                <p>Hands-on practice and continuous improvement</p>
                             </div>
                         </div>
 
-                    </div>
+                    </aside>
 
                 </div>
 
@@ -315,90 +270,159 @@
 
         </section>
 
+        <!-- Experience -->
+        <section class="section experience-section" id="experience">
 
-        <!-- Skills Section -->
+            <div class="container">
+
+                <div class="section-heading reveal">
+                    <span class="section-tag">02 / EXPERIENCE</span>
+
+                    <h2>
+                        Professional <span class="gradient-text">experience.</span>
+                    </h2>
+
+                    <p>
+                        My current role and the technical areas I work with.
+                    </p>
+                </div>
+
+                <article class="glass-card experience-card reveal">
+
+                    <div class="experience-marker">
+                        <span></span>
+                    </div>
+
+                    <div class="experience-content">
+
+                        <div class="experience-meta">
+                            <span class="experience-type">
+                                CURRENT EXPERIENCE
+                            </span>
+
+                            <span class="experience-date">
+                                SEPTEMBER 2026 – PRESENT
+                            </span>
+                        </div>
+
+                        <h3>GenAI Technical Department</h3>
+
+                        <h4>
+                            Craftechco IT Solutions Private Limited
+                        </h4>
+
+                        <p>
+                            Working on GenAI-focused technical tasks involving
+                            Python development, AI integrations, API-based
+                            workflows and application development.
+                        </p>
+
+                        <div class="experience-tags">
+                            <span>Python</span>
+                            <span>Generative AI</span>
+                            <span>LLMs</span>
+                            <span>API Integration</span>
+                            <span>Automation</span>
+                        </div>
+
+                    </div>
+
+                </article>
+
+            </div>
+
+        </section>
+
+        <!-- Skills -->
         <section class="section skills-section" id="skills">
 
             <div class="container">
 
                 <div class="section-heading reveal">
-                    <span class="section-tag">02 / TECH STACK</span>
+                    <span class="section-tag">03 / TECHNICAL SKILLS</span>
 
                     <h2>
-                        Technologies I
-                        <span class="gradient-text">Work With.</span>
+                        Technologies I <span class="gradient-text">work with.</span>
                     </h2>
 
                     <p>
-                        Tools and technologies explored through hands-on
-                        development and practical projects.
+                        Technical areas and tools used in my development work.
                     </p>
                 </div>
 
                 <div class="skills-grid">
 
-                    <div class="skill-card glass-card reveal">
-                        <span class="skill-number">01</span>
-                        <div class="skill-icon">🐍</div>
+                    <article class="glass-card skill-card reveal">
+                        <span class="skill-icon">🐍</span>
                         <h3>Programming</h3>
-                        <p>Python for scripting, application logic and backend workflows.</p>
-                    </div>
+                        <p>
+                            Python for scripting, application logic and backend workflows.
+                        </p>
+                    </article>
 
-                    <div class="skill-card glass-card reveal">
-                        <span class="skill-number">02</span>
-                        <div class="skill-icon">⚡</div>
+                    <article class="glass-card skill-card reveal">
+                        <span class="skill-icon">⚡</span>
                         <h3>Backend Development</h3>
-                        <p>FastAPI and REST API development for building application services.</p>
-                    </div>
+                        <p>
+                            FastAPI and REST APIs for building application services.
+                        </p>
+                    </article>
 
-                    <div class="skill-card glass-card reveal">
-                        <span class="skill-number">03</span>
-                        <div class="skill-icon">🤖</div>
-                        <h3>Generative AI & LLMs</h3>
-                        <p>OpenRouter, Groq API, prompt engineering and LLM-based workflows.</p>
-                    </div>
+                    <article class="glass-card skill-card reveal">
+                        <span class="skill-icon">🤖</span>
+                        <h3>Generative AI &amp; LLMs</h3>
+                        <p>
+                            OpenRouter, Groq API, prompt engineering and LLM-based workflows.
+                        </p>
+                    </article>
 
-                    <div class="skill-card glass-card reveal">
-                        <span class="skill-number">04</span>
-                        <div class="skill-icon">🎙️</div>
-                        <h3>Speech & Audio AI</h3>
-                        <p>Whisper-based transcription, speech processing and pronunciation assessment.</p>
-                    </div>
+                    <article class="glass-card skill-card reveal">
+                        <span class="skill-icon">🎙️</span>
+                        <h3>Speech &amp; Audio AI</h3>
+                        <p>
+                            Whisper-based transcription, speech processing and assessment workflows.
+                        </p>
+                    </article>
 
-                    <div class="skill-card glass-card reveal">
-                        <span class="skill-number">05</span>
-                        <div class="skill-icon">👁️</div>
+                    <article class="glass-card skill-card reveal">
+                        <span class="skill-icon">👁️</span>
                         <h3>Computer Vision</h3>
-                        <p>OpenCV and MediaPipe for image, video and facial-landmark processing.</p>
-                    </div>
+                        <p>
+                            OpenCV and MediaPipe for image, video and facial-landmark processing.
+                        </p>
+                    </article>
 
-                    <div class="skill-card glass-card reveal">
-                        <span class="skill-number">06</span>
-                        <div class="skill-icon">🔗</div>
-                        <h3>API Integration & Data Services</h3>
-                        <p>REST APIs, SheetDB and Context.dev for connecting services and retrieving data.</p>
-                    </div>
+                    <article class="glass-card skill-card reveal">
+                        <span class="skill-icon">🔗</span>
+                        <h3>API &amp; Data Integration</h3>
+                        <p>
+                            REST API integration and services such as SheetDB and Context.dev.
+                        </p>
+                    </article>
 
-                    <div class="skill-card glass-card reveal">
-                        <span class="skill-number">07</span>
-                        <div class="skill-icon">☁️</div>
-                        <h3>Database & Cloud Services</h3>
-                        <p>Firebase and Firestore for application data and cloud-backed workflows.</p>
-                    </div>
+                    <article class="glass-card skill-card reveal">
+                        <span class="skill-icon">☁️</span>
+                        <h3>Database &amp; Cloud</h3>
+                        <p>
+                            Firebase and Firestore for application data and cloud-backed workflows.
+                        </p>
+                    </article>
 
-                    <div class="skill-card glass-card reveal">
-                        <span class="skill-number">08</span>
-                        <div class="skill-icon">🛠️</div>
+                    <article class="glass-card skill-card reveal">
+                        <span class="skill-icon">🛠️</span>
                         <h3>Development Tools</h3>
-                        <p>Git, GitHub, GitHub CLI, VS Code and PowerShell for development and version control.</p>
-                    </div>
+                        <p>
+                            Git, GitHub, GitHub CLI, VS Code and PowerShell.
+                        </p>
+                    </article>
 
-                    <div class="skill-card glass-card reveal">
-                        <span class="skill-number">09</span>
-                        <div class="skill-icon">🌐</div>
+                    <article class="glass-card skill-card reveal">
+                        <span class="skill-icon">🌐</span>
                         <h3>Web Technologies</h3>
-                        <p>HTML and CSS for building and styling web interfaces.</p>
-                    </div>
+                        <p>
+                            HTML, CSS and JavaScript for responsive web interfaces.
+                        </p>
+                    </article>
 
                 </div>
 
@@ -406,172 +430,89 @@
 
         </section>
 
-
-        <!-- Projects Section -->
-        <section class="section projects-section" id="projects">
+        <!-- Education -->
+        <section class="section education-section" id="education">
 
             <div class="container">
 
                 <div class="section-heading reveal">
-                    <span class="section-tag">03 / SELECTED WORK</span>
+                    <span class="section-tag">04 / EDUCATION</span>
 
                     <h2>
-                        Projects Built With
-                        <span class="gradient-text">Purpose.</span>
+                        Academic <span class="gradient-text">foundation.</span>
                     </h2>
 
-                    <p>
-                        A growing collection of practical engineering,
-                        automation and Generative AI projects.
-                    </p>
+                    <p>My undergraduate qualification.</p>
                 </div>
 
-                <div class="project-toolbar reveal">
+                <article class="glass-card education-card reveal">
 
-                    <div class="project-count">
-                        <span>38+</span> Projects in my GitHub journey
+                    <div class="education-icon">🎓</div>
+
+                    <div class="education-content">
+
+                        <span class="education-date">
+                            2020 – 2024
+                        </span>
+
+                        <h3>Bachelor of Technology (B.Tech)</h3>
+
+                        <h4>
+                            Electrical and Electronics Engineering (EEE)
+                        </h4>
+
+                        <p>
+                            Aditya College of Engineering and Technology, Surampalem
+                        </p>
+
+                        <span class="education-score">
+                            CGPA: 7.01
+                        </span>
+
                     </div>
 
-                    <a href="https://github.com/DKSSVP"
-                       target="_blank"
-                       rel="noopener noreferrer"
-                       class="text-link">
-                        View GitHub Profile ↗
-                    </a>
-
-                </div>
-
-                <div class="projects-grid" id="projectsGrid">
-
-                    <!-- Project cards will be generated using JavaScript -->
-
-                </div>
-
-                <div class="projects-footer">
-                    <button class="secondary-button" id="viewAllProjects">
-                        View All Projects <span>↓</span>
-                    </button>
-                </div>
+                </article>
 
             </div>
 
         </section>
 
-
-        <!-- Journey Section -->
-        <section class="section journey-section" id="journey">
-
-            <div class="container">
-
-                <div class="section-heading reveal">
-                    <span class="section-tag">04 / MY JOURNEY</span>
-
-                    <h2>
-                        Learning, Building &
-                        <span class="gradient-text">Growing.</span>
-                    </h2>
-
-                    <p>
-                        My academic foundation and continuous technical
-                        development.
-                    </p>
-                </div>
-
-                <div class="timeline">
-
-                    <div class="timeline-item reveal">
-                        <div class="timeline-marker"></div>
-
-                        <div class="timeline-card glass-card">
-                            <span class="timeline-date">SEPTEMBER 2026 – PRESENT</span>
-                            <h3>GenAI Technical Department</h3>
-                            <h4>Craftechco IT Solutions Private Limited</h4>
-                            <p>
-                                Working on practical Generative AI and software
-                                development tasks, including Python development,
-                                API integration and AI-powered application workflows.
-                            </p>
-                        </div>
-                    </div>
-
-                    <div class="timeline-item reveal">
-                        <div class="timeline-marker"></div>
-
-                        <div class="timeline-card glass-card">
-                            <span class="timeline-date">2020 – 2024</span>
-                            <h3>B.Tech Graduation</h3>
-                            <p>
-                                Completed Electrical and Electronics Engineering
-                                at Aditya College of Engineering and Technology.
-                            </p>
-                        </div>
-                    </div>
-
-                    <div class="timeline-item reveal">
-                        <div class="timeline-marker"></div>
-
-                        <div class="timeline-card glass-card">
-                            <span class="timeline-date">2024 – PRESENT</span>
-                            <h3>Technical Development</h3>
-                            <p>
-                                Exploring software development, Python,
-                                APIs, Git and practical engineering workflows.
-                            </p>
-                        </div>
-                    </div>
-
-                    <div class="timeline-item reveal">
-                        <div class="timeline-marker"></div>
-
-                        <div class="timeline-card glass-card">
-                            <span class="timeline-date">ONGOING</span>
-                            <h3>Generative AI Projects</h3>
-                            <p>
-                                Building hands-on projects involving LLMs,
-                                automation, computer vision and AI-powered
-                                applications.
-                            </p>
-                        </div>
-                    </div>
-
-                </div>
-
-            </div>
-
-        </section>
-
-
-        <!-- Contact Section -->
+        <!-- Connect -->
         <section class="section contact-section" id="contact">
 
             <div class="container">
 
                 <div class="contact-card glass-card reveal">
 
-                    <span class="section-tag">05 / GET IN TOUCH</span>
+                    <span class="section-tag">05 / CONNECT</span>
 
                     <h2>
-                        Have an Idea?
-                        <span class="gradient-text">Let's Build It.</span>
+                        Let's <span class="gradient-text">connect.</span>
                     </h2>
 
                     <p>
-                        Interested in technology, AI and meaningful
-                        engineering solutions? Let's connect and explore
-                        opportunities to create something valuable.
+                        You can find me on LinkedIn and GitHub to connect
+                        professionally and follow my technical journey.
                     </p>
 
                     <div class="contact-actions">
 
-                        <a href="https://github.com/DKSSVP"
-                           target="_blank"
-                           rel="noopener noreferrer"
-                           class="primary-button">
-                            Connect on GitHub ↗
+                        <a
+                            class="primary-button"
+                            href="https://www.linkedin.com/in/damodhara-k-s-s-vara-prasad-3380b7214/"
+                            target="_blank"
+                            rel="noopener noreferrer"
+                        >
+                            Connect on LinkedIn ↗
                         </a>
 
-                        <a href="#home" class="secondary-button">
-                            Back to Top ↑
+                        <a
+                            class="secondary-button"
+                            href="https://github.com/DKSSVP"
+                            target="_blank"
+                            rel="noopener noreferrer"
+                        >
+                            Visit GitHub ↗
                         </a>
 
                     </div>
@@ -584,17 +525,16 @@
 
     </main>
 
-
     <!-- Footer -->
     <footer class="footer">
 
         <div class="container footer-content">
 
-            <a href="#home" class="logo">PR<span>.</span></a>
+            <a href="#home" class="logo">
+                PR<span>.</span>
+            </a>
 
-            <p>
-                Designed & Built by Prasad
-            </p>
+            <p>Designed &amp; built by Prasad</p>
 
             <p class="copyright">
                 © <span id="currentYear"></span> Prasad. All rights reserved.
@@ -603,7 +543,6 @@
         </div>
 
     </footer>
-
 
     <script src="js/script.js"></script>
 
