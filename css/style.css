@@ -375,12 +375,27 @@ button {
 }
 
 .hero-socials a {
-    transition: color .25s,transform .25s;
+    transition:
+        color .25s,
+        transform .25s,
+        border-color .25s,
+        background .25s;
+}
+
+.hero-socials .social-button {
+    padding: 10px 16px;
+    font-size: .86rem;
+}
+
+.hero-socials .social-button span {
+    color: var(--cyan);
 }
 
 .hero-socials a:hover {
     color: var(--cyan);
-    transform: translateY(-2px);
+    transform: translateY(-3px);
+    border-color: rgba(103,232,249,.45);
+    background: rgba(103,232,249,.07);
 }
 
 .social-divider {
@@ -1169,6 +1184,7 @@ button:focus-visible {
 
     .hero-socials {
         margin-top: 25px;
+        flex-wrap: wrap;
     }
 
     .note-top {
